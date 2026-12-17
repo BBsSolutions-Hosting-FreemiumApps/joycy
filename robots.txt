@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: [https://joycy.nl/sitemap.xml]

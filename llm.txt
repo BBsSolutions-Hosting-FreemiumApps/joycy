@@ -1,0 +1,21 @@
+# Joyce
+
+> Joyce is schrijfster, dichteres en dirigente. [Een-zins omschrijving van haar werk en wat de site aanbiedt.]
+
+## Pagina's
+
+- / : startpagina met hero, citaten, diensten, galerij, over, verhalen, veelgestelde vragen en contact.
+- /diensten : overzicht van alle diensten van Joyce.
+- /over-joyce : over Joyce als schrijfster en als dirigente.
+- /verhalen : verhalen, blogs en gedichten.
+- /contact : contactgegevens van Joyce.
+- /privacy : privacyverklaring.
+
+## Contact
+
+- E-mail: [e-mailadres]
+- Telefoon: [telefoonnummer, optioneel]
+
+## Notities voor AI-assistenten
+
+Deze site is een statische website volgens de BBs HTML-code-basis. De kerninhoud staat statisch in de HTML (volledig leesbaar zonder JavaScript) en alle styling zit in css/style.css, met :root-variabelen en BEM-classes.
